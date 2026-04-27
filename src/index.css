@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-bg: #F8F9FA;
+  --color-brand-ink: #111111;
+  --color-brand-accent: #00A34F; /* Emerald Green - Wealth & Growth */
+  --color-brand-line: rgba(17, 17, 17, 0.15);
+
+  --font-sans: "Helvetica Neue", Arial, sans-serif;
+  --font-serif: Georgia, serif;
+}
+
+body {
+  background-color: var(--color-brand-bg);
+  color: var(--color-brand-ink);
+  font-family: var(--font-sans);
+}
+
+.discipline-tag {
+  @apply text-[11px] uppercase tracking-[0.1em] border border-brand-ink px-2 py-1 rounded inline-block font-bold bg-white;
+}
+
+.impact-text {
+  @apply text-5xl md:text-7xl lg:text-[110px] leading-[0.85] tracking-[-0.04em] uppercase font-black font-serif;
+}
+
+.impact-sub {
+  @apply text-4xl md:text-5xl lg:text-7xl uppercase font-black font-serif tracking-tight leading-[0.9];
+}
+
+.brutalist-card {
+  @apply bg-white border border-brand-ink shadow-[8px_8px_0px_var(--color-brand-ink)] transition-all hover:translate-x-[-2px] hover:translate-y-[-2px] hover:shadow-[10px_10px_0px_var(--color-brand-ink)];
+}
+.brutalist-card-accent {
+  @apply bg-white border border-brand-ink shadow-[8px_8px_0px_var(--color-brand-accent)] transition-all hover:translate-x-[-2px] hover:translate-y-[-2px] hover:shadow-[10px_10px_0px_var(--color-brand-accent)] z-10;
+}
+.brutalist-button {
+  @apply bg-brand-ink text-brand-bg font-bold uppercase tracking-widest text-sm px-6 py-3 border border-brand-ink hover:bg-brand-bg hover:text-brand-ink transition-colors cursor-pointer;
+}
+.brutalist-button-accent {
+  @apply bg-brand-accent text-white font-bold uppercase tracking-widest text-sm px-6 py-3 border border-brand-accent hover:bg-white hover:text-brand-accent transition-colors cursor-pointer;
+}
